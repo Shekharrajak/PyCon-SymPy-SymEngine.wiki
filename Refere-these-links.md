@@ -1,0 +1,3 @@
+[Pycon UK 2016](https://www.youtube.com/watch?v=f4cXX0wa9VM&t=599s)
+
+Mechanics : [https://www.moorepants.info/blog/npendulum.html](https://www.moorepants.info/blog/npendulum.html)
