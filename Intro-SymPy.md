@@ -1,3 +1,1 @@
 SymPy (http://sympy.org/en/) is a module for performingsymbolic mathematics. Most scientiﬁc computation is per-formed numerically, e.g. where equations are evaluated withspeciﬁc values. With symbolic processing, such as is imple-mented in Mathematica and Maple, the equations themselvesare manipulated. Thus, SymPy can determine that the deriva-tive of sin(x) with respect to xis cos(x). This is done directlyon the expression and without use of any numerical valuesfor x. 
-
-Why scientists should learn to program in Python (PDF Download Available). Available from: https://www.researchgate.net/publication/269995603_Why_scientists_should_learn_to_program_in_Python [accessed Oct 18 2017].
