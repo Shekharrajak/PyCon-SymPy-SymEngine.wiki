@@ -7,3 +7,5 @@ If people don't have ipython run the statements in sympy live  SymPy Live (http:
 [plotting example](https://www.youtube.com/watch?v=EG9uOGPBkvQ)
 
 [http://mattpap.github.io/scipy-2011-tutorial/html/basics.html](http://mattpap.github.io/scipy-2011-tutorial/html/basics.html)
+
+Basic tutorial : https://github.com/sympy/sympy/wiki/Tutorial
