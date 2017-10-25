@@ -9,3 +9,6 @@ If people don't have ipython run the statements in sympy live  SymPy Live (http:
 [http://mattpap.github.io/scipy-2011-tutorial/html/basics.html](http://mattpap.github.io/scipy-2011-tutorial/html/basics.html)
 
 Basic tutorial : https://github.com/sympy/sympy/wiki/Tutorial
+
+
+https://en.wikipedia.org/wiki/SymPy
